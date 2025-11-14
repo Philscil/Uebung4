@@ -2,13 +2,10 @@ package h1;
 
 public class H1_main {
     public static void main(String[] args) {
-        int zone = 7;
+        int zone = 1000;
         double price;
 
         switch (zone) {
-            case 0:
-                price = 0;
-                break;
             case 1:
                 price = 2.00;
                 break;

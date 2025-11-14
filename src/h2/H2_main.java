@@ -2,11 +2,11 @@ package h2;
 
 public class H2_main {
     public static void main (String[] args) {
-        boolean x = true;
-        boolean y = true;
-        boolean a = true;
-        boolean b = true;
-        boolean c = true;
+        boolean x;
+        boolean y;
+        boolean a;
+        boolean b;
+        boolean c;
 
         int input = 10;
 
@@ -34,7 +34,7 @@ public class H2_main {
             b = false;
         }
 
-        if ((x && !y) || (!x || !y)) {
+        if (!y) {
             c = true;
         } else {
             c = false;
